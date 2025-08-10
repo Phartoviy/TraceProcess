@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/new">
+        <file>logo_trace.png</file>
+    </qresource>
+</RCC>
